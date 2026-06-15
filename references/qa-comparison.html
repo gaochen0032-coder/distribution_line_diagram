@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design QA Comparison</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 16px;
+        background: #f8fafc;
+        color: #0f172a;
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      }
+
+      .comparison {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+        align-items: start;
+      }
+
+      figure {
+        margin: 0;
+        background: #fff;
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      figcaption {
+        padding: 10px 12px;
+        border-bottom: 1px solid #e2e8f0;
+        font-size: 15px;
+        font-weight: 700;
+      }
+
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="comparison">
+      <figure>
+        <figcaption>Source visual target: option 2</figcaption>
+        <img src="./visual-target-option-2.png" alt="Source visual target option 2" />
+      </figure>
+      <figure>
+        <figcaption>Implementation screenshot</figcaption>
+        <img src="./implementation-screenshot.png" alt="Implementation screenshot" />
+      </figure>
+    </main>
+  </body>
+</html>
